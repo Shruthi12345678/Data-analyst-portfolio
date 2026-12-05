@@ -65,7 +65,7 @@ Python 3.8+ with the standard library only (SQLite ≥ 3.25 for window functions
 ### 1. Retention drops hardest in the first 3 months, and again at month 12
 Blended retention: **91.6% at M1 → 79.8% at M3 → 70.2% at M6 → 58.4% at M11 → 52.0% at M12**. The M11→M12 cliff (−6.4 pp, vs −2.2 pp the months before) is annual plans coming up for renewal.
 
-![cohort heatmap](docs/cohort_heatmap.png)
+![cohort heatmap](cohort_heatmap.png)
 
 ### 2. Mobile Monthly is the leak
 | Plan | Churn % | Churned within 3 months |
@@ -81,12 +81,12 @@ Mobile Monthly is 34% of the customer base but accounts for 48% of all churned c
 ### 3. Acquisition channel and device matter
 Telecom Bundle (54.4%) and Instagram Ads (54.2%) churn most; Referral (44.1%) and Organic (46.1%) least. The worst combo, **Telecom Bundle × Mobile Monthly, loses 76.4%** of customers. **Smart TV** users churn at 37.2% versus **57.1% on Mobile**.
 
-![churn by plan and channel](docs/churn_by_plan_channel.png)
+![churn by plan and channel](churn_by_plan_channel.png)
 
 ### 4. The "IPL hangover"
 Signups spike in Mar–May (IPL season). Those customers retain worse (**67.5% vs 72.5% at M6**) and cancel in a visible wave in **June–July**: 454 IPL-joiners churned in June 2024 vs 58 other customers.
 
-![IPL hangover](docs/ipl_hangover.png)
+![IPL hangover](ipl_hangover.png)
 
 ### 5. Engagement and payments are the early-warning signals
 - Customers in the lowest early-engagement quartile churn at **50.8%** vs **30.3%** in the top quartile (customers who stayed 3+ months only, to avoid reverse causality).
