@@ -1,0 +1,6 @@
+plan_id,plan_name,billing_cycle,price_per_cycle,monthly_equivalent
+1,Mobile Monthly,monthly,149,149.0
+2,Standard Monthly,monthly,499,499.0
+3,Premium Monthly,monthly,649,649.0
+4,Standard Annual,annual,4999,416.58
+5,Premium Annual,annual,6499,541.58
