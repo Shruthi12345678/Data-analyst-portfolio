@@ -1,0 +1,5 @@
+building_age,listings,avg_price_index,vs_locality_median_pct
+0-2 yrs (new),4619,1.076,7.6
+3-5 yrs,2823,1.047,4.7
+6-10 yrs,2416,0.964,-3.6
+10+ yrs,1842,0.836,-16.4

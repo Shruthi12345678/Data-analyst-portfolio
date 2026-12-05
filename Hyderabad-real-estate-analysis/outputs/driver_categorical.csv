@@ -1,0 +1,10 @@
+driver,category,listings,vs_locality_median_pct
+Builder,Tier-1 Builder,2256,15.4
+Builder,Local Builder,4025,0.8
+Builder,Resale / Individual,5419,-5.3
+Furnishing,Fully Furnished,1831,5.4
+Furnishing,Semi-Furnished,4197,1.4
+Furnishing,Unknown,580,0.8
+Furnishing,Unfurnished,5092,-1.4
+RERA,RERA registered,6435,5.4
+RERA,Not registered,5265,-4.9

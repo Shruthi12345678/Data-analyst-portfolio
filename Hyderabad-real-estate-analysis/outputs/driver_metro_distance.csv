@@ -1,0 +1,6 @@
+metro_position,listings,avg_price_index,vs_locality_median_pct
+a) Much closer to metro than locality norm (>1.5 km),1185,1.152,15.2
+b) Somewhat closer,1489,1.039,3.9
+c) Typical,6348,1.003,0.3
+d) Somewhat farther,1505,0.972,-2.8
+e) Much farther (>1.5 km),1173,0.894,-10.6

@@ -1,0 +1,6 @@
+step,rows_
+Raw listings scraped,12353
+After removing re-posted duplicates,12000
+  - missing area (excluded),241
+  - price typos / outliers (excluded),59
+Rows used for analysis,11700

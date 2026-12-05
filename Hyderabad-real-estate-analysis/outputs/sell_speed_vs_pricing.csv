@@ -1,0 +1,5 @@
+pricing_position,listings,sold_within_90_days_pct,avg_days_if_sold_fast
+a) Under-priced (>10% below locality),2650,99.4,31.0
+b) Slightly below median,2684,99.4,36.0
+c) Slightly above median,2661,97.4,42.0
+d) Over-priced (>10% above),2670,92.2,49.0

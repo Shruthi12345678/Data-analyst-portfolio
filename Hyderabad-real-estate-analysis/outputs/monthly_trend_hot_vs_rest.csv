@@ -1,0 +1,73 @@
+month,segment,avg_psf,moving_avg_3m,growth_since_jan23_pct
+2023-01,Hot: Kokapet/FD/Tellapur,7323.0,7323.0,0.0
+2023-02,Hot: Kokapet/FD/Tellapur,7297.0,7310.0,-0.4
+2023-03,Hot: Kokapet/FD/Tellapur,7938.0,7519.0,8.4
+2023-04,Hot: Kokapet/FD/Tellapur,7679.0,7638.0,4.9
+2023-05,Hot: Kokapet/FD/Tellapur,7502.0,7706.0,2.4
+2023-06,Hot: Kokapet/FD/Tellapur,7797.0,7659.0,6.5
+2023-07,Hot: Kokapet/FD/Tellapur,7422.0,7574.0,1.4
+2023-08,Hot: Kokapet/FD/Tellapur,8405.0,7875.0,14.8
+2023-09,Hot: Kokapet/FD/Tellapur,7834.0,7887.0,7.0
+2023-10,Hot: Kokapet/FD/Tellapur,8056.0,8098.0,10.0
+2023-11,Hot: Kokapet/FD/Tellapur,8358.0,8083.0,14.1
+2023-12,Hot: Kokapet/FD/Tellapur,8649.0,8354.0,18.1
+2024-01,Hot: Kokapet/FD/Tellapur,9245.0,8751.0,26.2
+2024-02,Hot: Kokapet/FD/Tellapur,8800.0,8898.0,20.2
+2024-03,Hot: Kokapet/FD/Tellapur,8307.0,8784.0,13.4
+2024-04,Hot: Kokapet/FD/Tellapur,9551.0,8886.0,30.4
+2024-05,Hot: Kokapet/FD/Tellapur,9233.0,9030.0,26.1
+2024-06,Hot: Kokapet/FD/Tellapur,9733.0,9506.0,32.9
+2024-07,Hot: Kokapet/FD/Tellapur,9643.0,9536.0,31.7
+2024-08,Hot: Kokapet/FD/Tellapur,9680.0,9685.0,32.2
+2024-09,Hot: Kokapet/FD/Tellapur,10350.0,9891.0,41.3
+2024-10,Hot: Kokapet/FD/Tellapur,11422.0,10484.0,56.0
+2024-11,Hot: Kokapet/FD/Tellapur,10585.0,10785.0,44.5
+2024-12,Hot: Kokapet/FD/Tellapur,11233.0,11080.0,53.4
+2025-01,Hot: Kokapet/FD/Tellapur,10176.0,10665.0,39.0
+2025-02,Hot: Kokapet/FD/Tellapur,11227.0,10879.0,53.3
+2025-03,Hot: Kokapet/FD/Tellapur,11296.0,10900.0,54.3
+2025-04,Hot: Kokapet/FD/Tellapur,10077.0,10867.0,37.6
+2025-05,Hot: Kokapet/FD/Tellapur,12616.0,11330.0,72.3
+2025-06,Hot: Kokapet/FD/Tellapur,12086.0,11593.0,65.0
+2025-07,Hot: Kokapet/FD/Tellapur,11284.0,11995.0,54.1
+2025-08,Hot: Kokapet/FD/Tellapur,10672.0,11347.0,45.7
+2025-09,Hot: Kokapet/FD/Tellapur,13939.0,11965.0,90.3
+2025-10,Hot: Kokapet/FD/Tellapur,10099.0,11570.0,37.9
+2025-11,Hot: Kokapet/FD/Tellapur,12121.0,12053.0,65.5
+2025-12,Hot: Kokapet/FD/Tellapur,11398.0,11206.0,55.6
+2023-01,Rest of Hyderabad,7725.0,7725.0,0.0
+2023-02,Rest of Hyderabad,7472.0,7599.0,-3.3
+2023-03,Rest of Hyderabad,8490.0,7896.0,9.9
+2023-04,Rest of Hyderabad,7934.0,7965.0,2.7
+2023-05,Rest of Hyderabad,7971.0,8132.0,3.2
+2023-06,Rest of Hyderabad,7836.0,7914.0,1.4
+2023-07,Rest of Hyderabad,7615.0,7807.0,-1.4
+2023-08,Rest of Hyderabad,8308.0,7919.0,7.5
+2023-09,Rest of Hyderabad,8125.0,8016.0,5.2
+2023-10,Rest of Hyderabad,8141.0,8191.0,5.4
+2023-11,Rest of Hyderabad,8290.0,8185.0,7.3
+2023-12,Rest of Hyderabad,8197.0,8209.0,6.1
+2024-01,Rest of Hyderabad,8310.0,8266.0,7.6
+2024-02,Rest of Hyderabad,7835.0,8114.0,1.4
+2024-03,Rest of Hyderabad,8675.0,8273.0,12.3
+2024-04,Rest of Hyderabad,8572.0,8361.0,11.0
+2024-05,Rest of Hyderabad,9014.0,8754.0,16.7
+2024-06,Rest of Hyderabad,8126.0,8571.0,5.2
+2024-07,Rest of Hyderabad,8616.0,8585.0,11.5
+2024-08,Rest of Hyderabad,8877.0,8540.0,14.9
+2024-09,Rest of Hyderabad,9362.0,8952.0,21.2
+2024-10,Rest of Hyderabad,8710.0,8983.0,12.8
+2024-11,Rest of Hyderabad,8301.0,8791.0,7.5
+2024-12,Rest of Hyderabad,9105.0,8705.0,17.9
+2025-01,Rest of Hyderabad,8847.0,8751.0,14.5
+2025-02,Rest of Hyderabad,8221.0,8724.0,6.4
+2025-03,Rest of Hyderabad,8612.0,8560.0,11.5
+2025-04,Rest of Hyderabad,8505.0,8446.0,10.1
+2025-05,Rest of Hyderabad,9433.0,8850.0,22.1
+2025-06,Rest of Hyderabad,9557.0,9165.0,23.7
+2025-07,Rest of Hyderabad,8881.0,9290.0,15.0
+2025-08,Rest of Hyderabad,9616.0,9351.0,24.5
+2025-09,Rest of Hyderabad,10068.0,9522.0,30.3
+2025-10,Rest of Hyderabad,9772.0,9819.0,26.5
+2025-11,Rest of Hyderabad,9869.0,9903.0,27.8
+2025-12,Rest of Hyderabad,9255.0,9632.0,19.8
